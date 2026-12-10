@@ -1,0 +1,34 @@
+{
+  "python": "3.11.5",
+  "torch": "2.0.0+cu118",
+  "torchvision": "0.15.1+cu118",
+  "os": "Windows-10-10.0.19045-SP0",
+  "device": "Quadro RTX 3000",
+  "pretrained": true,
+  "image_size": [
+    64,
+    640
+  ],
+  "base_seed": 201944445,
+  "run_seeds": [
+    201945445,
+    201946445,
+    201947445,
+    201948445,
+    201949445
+  ],
+  "budgets": [
+    10,
+    20,
+    40,
+    80,
+    160,
+    280
+  ],
+  "augmentation": {
+    "rotate_deg": 3.0,
+    "translate": 0.02,
+    "brightness": 0.1,
+    "contrast": 0.1
+  }
+}

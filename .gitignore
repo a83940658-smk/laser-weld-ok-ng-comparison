@@ -1,0 +1,26 @@
+# Proprietary images: never commit
+data/
+*.bmp
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+
+# Generated outputs (may contain example images)
+outputs/
+analysis/outputs/
+analysis/figures/
+*.png
+*.svg
+*.pdf
+
+# Python / IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.venv/
+venv/
+*.pt
+*.pth
